@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Resume of Alex Morgan — Software Developer">
+  <title>Resume | Alex Morgan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">AM<span>.</span></a>
+      <button class="nav-toggle" aria-label="Toggle menu">&#9776;</button>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Resume</a>
+        <a href="bio.html">Bio-data</a>
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode">&#9790;</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="avatar">AM</div>
+      <div class="hero-text">
+        <h1>Alex Morgan</h1>
+        <p class="tagline" id="typed">Software Developer</p>
+        <ul class="contact-list">
+          <li>&#9993; <a href="mailto:alex.morgan@example.com">alex.morgan@example.com</a></li>
+          <li>&#9742; +91 98765 43210</li>
+          <li>&#9873; New Delhi, India</li>
+          <li>&#128279; <a href="https://github.com/" target="_blank" rel="noopener">github.com/alexmorgan</a></li>
+        </ul>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="printBtn">Download / Print</button>
+          <a href="bio.html" class="btn btn-outline">View Bio-data</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container main-grid">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="card reveal">
+        <h2 class="card-title">Skills</h2>
+        <div class="skill" data-level="90"><span>HTML &amp; CSS</span><div class="bar"><div class="fill"></div></div></div>
+        <div class="skill" data-level="85"><span>JavaScript / jQuery</span><div class="bar"><div class="fill"></div></div></div>
+        <div class="skill" data-level="75"><span>React</span><div class="bar"><div class="fill"></div></div></div>
+        <div class="skill" data-level="70"><span>Python</span><div class="bar"><div class="fill"></div></div></div>
+        <div class="skill" data-level="65"><span>SQL &amp; Databases</span><div class="bar"><div class="fill"></div></div></div>
+        <div class="skill" data-level="80"><span>Git &amp; GitHub</span><div class="bar"><div class="fill"></div></div></div>
+      </div>
+
+      <div class="card reveal">
+        <h2 class="card-title">Tools</h2>
+        <div class="tags">
+          <span>VS Code</span><span>Figma</span><span>Node.js</span><span>Bootstrap</span>
+          <span>Linux</span><span>Postman</span><span>Firebase</span>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <h2 class="card-title">Languages</h2>
+        <ul class="plain-list">
+          <li><strong>English</strong> — Fluent</li>
+          <li><strong>Hindi</strong> — Native</li>
+          <li><strong>French</strong> — Basic</li>
+        </ul>
+      </div>
+    </aside>
+
+    <!-- Main content -->
+    <div class="content">
+      <section class="card reveal">
+        <h2 class="card-title">Profile</h2>
+        <p>
+          Detail-oriented software developer with a passion for building clean, accessible and
+          responsive web applications. Experienced in front-end development, comfortable with
+          back-end fundamentals, and always eager to learn new technologies and collaborate with teams.
+        </p>
+      </section>
+
+      <section class="card reveal">
+        <h2 class="card-title collapsible">Experience <span class="chev">&#9662;</span></h2>
+        <div class="collapse-body">
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-head">
+                <h3>Front-End Developer Intern</h3>
+                <span class="date">Jun 2025 – Present</span>
+              </div>
+              <p class="org">TechNova Solutions, New Delhi</p>
+              <ul>
+                <li>Built reusable UI components that cut page development time by 30%.</li>
+                <li>Improved Lighthouse performance scores from 68 to 94 on key pages.</li>
+                <li>Worked with designers to convert Figma mockups into responsive layouts.</li>
+              </ul>
+            </div>
+            <div class="tl-item">
+              <div class="tl-head">
+                <h3>Freelance Web Developer</h3>
+                <span class="date">Jan 2024 – May 2025</span>
+              </div>
+              <p class="org">Self-employed</p>
+              <ul>
+                <li>Designed and delivered 10+ websites for small businesses and individuals.</li>
+                <li>Handled hosting, domain setup and basic SEO for every client.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card reveal">
+        <h2 class="card-title collapsible">Education <span class="chev">&#9662;</span></h2>
+        <div class="collapse-body">
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-head">
+                <h3>B.Tech in Computer Science</h3>
+                <span class="date">2022 – 2026</span>
+              </div>
+              <p class="org">ABC Institute of Technology · CGPA 8.6/10</p>
+            </div>
+            <div class="tl-item">
+              <div class="tl-head">
+                <h3>Senior Secondary (XII), CBSE</h3>
+                <span class="date">2022</span>
+              </div>
+              <p class="org">XYZ Public School · 92%</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card reveal">
+        <h2 class="card-title">Projects</h2>
+        <div class="projects">
+          <div class="project">
+            <h3>Task Manager App</h3>
+            <p>A to-do app with drag-and-drop, local storage and dark mode.</p>
+            <div class="tags small"><span>JavaScript</span><span>CSS</span></div>
+          </div>
+          <div class="project">
+            <h3>Weather Dashboard</h3>
+            <p>Live weather lookup with a public API and a 5-day forecast chart.</p>
+            <div class="tags small"><span>React</span><span>API</span></div>
+          </div>
+          <div class="project">
+            <h3>Portfolio Website</h3>
+            <p>A personal multi-page portfolio with animations and a contact form.</p>
+            <div class="tags small"><span>HTML</span><span>jQuery</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card reveal">
+        <h2 class="card-title">Certifications &amp; Achievements</h2>
+        <ul class="plain-list check">
+          <li>Responsive Web Design Certification — freeCodeCamp</li>
+          <li>Winner, College Hackathon 2024</li>
+          <li>Google Cloud Fundamentals — Coursera</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Alex Morgan · Built with HTML, CSS &amp; jQuery</p>
+  </footer>
+
+  <button id="toTop" class="to-top" aria-label="Back to top">&#8593;</button>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
